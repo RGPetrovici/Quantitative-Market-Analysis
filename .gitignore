@@ -221,3 +221,40 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# Python environment
+__pycache__/
+.venv/
+venv/
+*.pyc
+.pytest_cache/
+
+# Private market data
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+data/raw/
+data/private/
+
+# Proprietary strategies
+strategies/private/
+config/private/
+results/private/
+checkpoints/
+
+# Private research
+ICT_Backtester_*.zip
+ICT_v*/
+private/
+logs/
